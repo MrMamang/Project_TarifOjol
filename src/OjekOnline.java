@@ -74,6 +74,7 @@ public class OjekOnline {
      */
     private static void Tampilkan_Judul() {
         System.out.println("=== Program Penghitung Tarif Ojek Online ===");
+        System.out.println("hai");
     }
 
     /**
